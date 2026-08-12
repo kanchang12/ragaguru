@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RagaGuru — Ready-Made Pitch Detection Web App | Source Code License £100</title>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#E8821A">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/static/icons/favicon-16.png">
+<link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+
+<meta name="description" content="RagaGuru is a production-ready pitch detection web app — Python backend, browser-based pitch engine, lesson player with real-time tuner UI. Works with Western, Hindustani and Carnatic music. Source code license £100 one-time. Docker-ready. No recurring fees.">
+<meta name="keywords" content="pitch detection source code, music app source code, pitch training web app, buy music software code, real-time pitch detection python, browser pitch detection, music edtech, shruti tuner source code, sargam app, Western pitch trainer, web audio API pitch detection, music app for developers">
+<meta name="author" content="LOVEUAD LTD">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ragaguru.online/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ragaguru.online/">
+<meta property="og:title" content="RagaGuru — Pitch Detection Web App Source Code | £100">
+<meta property="og:description" content="Production-ready pitch detection app. Python + JS + Docker. Western, Hindustani, Carnatic. £100 one-time license.">
+<meta property="og:site_name" content="RagaGuru">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="RagaGuru — Pitch Detection Web App Source Code | £100">
+<meta name="twitter:description" content="Production-ready pitch detection app. Python + JS + Docker. £100 one-time.">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"What is RagaGuru?","acceptedAnswer":{"@type":"Answer","text":"RagaGuru is a free web app for practising Indian classical ragas. It listens to your voice or instrument through the microphone and shows real-time pitch feedback in both Sa-Re-Ga sargam and Western notation."}},
+  {"@type":"Question","name":"Which ragas can I practise on RagaGuru?","acceptedAnswer":{"@type":"Answer","text":"RagaGuru offers five ragas: Yaman, Bhupali, Bhairav, Desh and Purvi. Each raga has structured lessons covering aaroha, avaroha, pakad and characteristic phrases."}},
+  {"@type":"Question","name":"Is RagaGuru free?","acceptedAnswer":{"@type":"Answer","text":"Yes, completely free. All five ragas and all lessons are open — no login, no account, no payment needed."}},
+  {"@type":"Question","name":"Do I need to know music theory to use RagaGuru?","acceptedAnswer":{"@type":"Answer","text":"No. RagaGuru is designed for complete beginners. Tap the mic, follow the highlighted swara, and sing or play. The app tells you if you are sharp, flat or in tune."}},
+  {"@type":"Question","name":"Which instruments work with RagaGuru?","acceptedAnswer":{"@type":"Answer","text":"Any sustained-tone instrument: voice, harmonium, bansuri, violin, cello. The pitch detection uses your device microphone."}},
+  {"@type":"Question","name":"What is shruti tuning in RagaGuru?","acceptedAnswer":{"@type":"Answer","text":"RagaGuru supports both shruti (authentic Indian microtonal) and equal temperament (keyboard) tuning. Shruti mode uses the traditional cent offsets for each swara, giving a more authentic raga sound."}},
+  {"@type":"Question","name":"Can I calibrate my Sa on RagaGuru?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can pick your Sa from a dropdown (C3, D3, etc.) or use the microphone calibration — play and hold your tonic and RagaGuru locks onto it automatically."}}
+]}
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"RagaGuru","url":"https://ragaguru.online","description":"Free Indian classical raga practice with live pitch feedback in Sa-Re-Ga and Western notation.","applicationCategory":"MusicApplication","operatingSystem":"Web","offers":[{"@type":"Offer","price":"0","priceCurrency":"GBP","description":"Free live demo — all features."},{"@type":"Offer","price":"100","priceCurrency":"GBP","description":"Source code license — non-exclusive, one-time, Docker-ready."}],"publisher":{"@type":"Organization","name":"LOVEUAD LTD","url":"https://loveuad.com"}}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#FEFBF6;--surface:#FFF8EE;--card:#FFF;--border:#EDE4D3;--border2:#D9CCB8;--ink:#1A1206;--ink2:#5C4A2A;--ink3:#9A8060;--saffron:#E8821A;--saffron2:#C46A0A;--indigo:#3D2B8E;--green:#2E7D52}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:15px}
+a{color:inherit;text-decoration:none}
+
+nav{position:sticky;top:0;z-index:100;background:rgba(254,251,246,0.96);border-bottom:1px solid var(--border);backdrop-filter:blur(10px)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:'Playfair Display',serif;font-size:22px;font-weight:900;display:flex;align-items:center;gap:8px}
+.logo em{color:var(--saffron);font-style:italic}
+.nav-links{display:flex;gap:24px;font-size:13px;color:var(--ink2);align-items:center}
+.nav-links a:hover{color:var(--saffron)}
+.nav-cta{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--saffron);color:#fff;padding:8px 18px;border:none;cursor:pointer;transition:background 0.15s;text-decoration:none;display:inline-block}
+.nav-cta:hover{background:var(--saffron2)}
+
+.hero{padding:72px 20px 52px;max-width:860px;margin:0 auto;text-align:center}
+.hero-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--indigo);margin-bottom:20px;display:flex;align-items:center;justify-content:center;gap:8px}
+.hero-eyebrow::before{content:'♩';color:var(--saffron);font-size:16px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(36px,6vw,70px);line-height:1.05;letter-spacing:-1px;margin-bottom:20px}
+.hero h1 em{font-style:italic;color:var(--saffron)}
+.hero-sub{font-size:17px;color:var(--ink2);max-width:560px;margin:0 auto 36px;line-height:1.75}
+
+.btn{padding:13px 26px;font-size:14px;font-weight:500;cursor:pointer;border:none;transition:all 0.15s;font-family:'DM Sans',sans-serif;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn-primary{background:var(--saffron);color:#fff}.btn-primary:hover{background:var(--saffron2)}
+
+.trust-strip{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;padding:16px 20px;background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin-bottom:44px}
+.trust-item{font-size:13px;color:var(--ink2);display:flex;align-items:center;gap:6px}
+.trust-item strong{color:var(--ink);font-weight:600}
+
+section{max-width:900px;margin:0 auto;padding:0 20px 60px}
+section h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px}
+section p.sub{font-size:15px;color:var(--ink2);margin-bottom:28px}
+
+.raga-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.raga-card{background:var(--card);border:1.5px solid var(--border);padding:20px;border-radius:6px;transition:all 0.15s;cursor:pointer;text-decoration:none;color:inherit}
+.raga-card:hover{border-color:var(--saffron);transform:translateY(-2px);box-shadow:0 4px 16px rgba(232,130,26,0.12)}
+.raga-card h3{font-size:16px;font-weight:600;margin-bottom:4px}
+.raga-card .meta{font-size:12px;color:var(--ink3)}
+.raga-card .tags{display:flex;gap:5px;margin-top:8px;flex-wrap:wrap}
+.raga-card .tag{font-size:10px;padding:2px 7px;border:1px solid var(--border);color:var(--ink3);border-radius:2px;background:var(--surface)}
+
+.faq{max-width:700px;margin:0 auto;padding:0 20px 60px}
+.faq h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:24px;text-align:center}
+.faq-item{border-bottom:1px solid var(--border);padding:16px 0}
+.faq-q{font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.faq-q::after{content:'+';font-size:20px;color:var(--ink3)}
+.faq-item.open .faq-q::after{content:'−'}
+.faq-a{display:none;padding-top:10px;font-size:14px;color:var(--ink2);line-height:1.7}
+.faq-item.open .faq-a{display:block}
+
+.features{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-bottom:40px}
+.feat{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:20px}
+.feat h3{font-size:14px;font-weight:600;margin-bottom:6px}
+.feat p{font-size:13px;color:var(--ink2);line-height:1.6}
+
+footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;font-size:12px;color:var(--ink3)}
+footer a{color:var(--saffron)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo">♩ Raga<em>Guru</em></div>
+    <div class="nav-links">
+      <a href="#how">What's included</a>
+      <a href="#license">Buy — £100</a>
+      <a href="#faq">FAQ</a>
+      <a href="/raga" class="nav-cta">Live Demo</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-eyebrow">Python · Web Audio API · Docker · Ship in a Day</div>
+  <h1>Pitch detection app.<br>Already built.<br><em>£100, yours.</em></h1>
+  <p class="hero-sub">A production-ready web app with real-time pitch detection, tuner UI, lesson player, and microphone calibration. Python backend, browser-based audio engine, Dockerfile included. Works with Western scales, Hindustani ragas, Carnatic kritis — any pitched music. Buy the source code, deploy it for your clients.</p>
+  <a href="/raga" class="btn btn-primary">Try the Live Demo</a>
+  <a href="#license" class="btn" style="border:1.5px solid var(--border);margin-left:8px">Buy Source Code — £100</a>
+</div>
+
+<div class="trust-strip">
+  <div class="trust-item">🐍 <strong>Python + FastAPI</strong> backend</div>
+  <div class="trust-item">🎤 <strong>Browser pitch detection</strong> via Web Audio API</div>
+  <div class="trust-item">🐳 <strong>Dockerfile</strong> included</div>
+  <div class="trust-item">🎵 <strong>Western · Hindustani · Carnatic</strong></div>
+  <div class="trust-item">💷 <strong>£100 one-time</strong> — no recurring</div>
+</div>
+
+<section id="how">
+  <h2>What's in the box</h2>
+  <p class="sub">Everything you need to deploy a pitch training app for your clients.</p>
+  <div class="features">
+    <div class="feat">
+      <h3>Real-time pitch engine</h3>
+      <p>Browser-based pitch detection using Web Audio API — autocorrelation on raw audio buffer. No server-side audio processing. Works on mobile and desktop.</p>
+    </div>
+    <div class="feat">
+      <h3>Tuner UI with dual notation</h3>
+      <p>Animated gauge showing cents offset — sharp, flat, or in tune. Displays both Sa-Re-Ga sargam and Western (C, D, E) notation simultaneously.</p>
+    </div>
+    <div class="feat">
+      <h3>Lesson player with train + play modes</h3>
+      <p>Train mode listens via mic and advances when the student nails the note. Play mode sounds each note for ear training. Structured lessons from JSON files.</p>
+    </div>
+    <div class="feat">
+      <h3>JSON lesson format</h3>
+      <p>Add your own lessons — scales, melodies, ragas, kritis — as simple JSON. Each note has swara name, Western name, semitone offset, shruti cents, octave, and beat duration.</p>
+    </div>
+    <div class="feat">
+      <h3>Shruti + equal temperament</h3>
+      <p>Toggle between authentic Indian microtonal tuning and standard Western equal temperament. Both use the same lesson format — the tuning mode picks which cent values to use.</p>
+    </div>
+    <div class="feat">
+      <h3>Docker-ready deployment</h3>
+      <p>Python 3.11, FastAPI, uvicorn. Dockerfile included. Deploy to Cloud Run, Railway, Fly.io, any VPS, or run locally. SQLite for practice logging — no external database needed.</p>
+    </div>
+  </div>
+</section>
+
+<section id="ragas">
+  <h2>Ragas</h2>
+  <p class="sub">Each raga has structured lessons — aaroha, avaroha, pakad and characteristic phrases.</p>
+  <div class="raga-grid" id="raga-grid"></div>
+</section>
+
+<section id="license" style="max-width:700px;margin:0 auto;padding:0 20px 60px">
+  <div style="background:#fff;border:2px solid var(--saffron);border-radius:12px;padding:32px;text-align:center">
+    <h2 style="font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px">Buy the source code</h2>
+    <p style="font-size:36px;font-weight:800;color:var(--saffron);margin:12px 0">£100 <span style="font-size:14px;font-weight:400;color:var(--ink3)">one-time · non-exclusive · no support</span></p>
+    <p style="font-size:15px;color:var(--ink2);line-height:1.7;margin-bottom:20px;max-width:520px;margin-left:auto;margin-right:auto">
+      Complete source code — Python/FastAPI backend, browser pitch engine, tuner UI, lesson JSON format, practice logger (SQLite), Dockerfile. 
+      Deploy for your own clients, load any music, brand it yours. 
+      Works with Western scales, Hindustani ragas, Carnatic kritis — any pitched music.
+    </p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:24px">
+      <span style="font-size:12px;padding:5px 12px;border:1px solid var(--border);border-radius:4px;color:var(--ink2)">Python 3.11 + FastAPI</span>
+      <span style="font-size:12px;padding:5px 12px;border:1px solid var(--border);border-radius:4px;color:var(--ink2)">Vanilla JS frontend</span>
+      <span style="font-size:12px;padding:5px 12px;border:1px solid var(--border);border-radius:4px;color:var(--ink2)">Web Audio API pitch detection</span>
+      <span style="font-size:12px;padding:5px 12px;border:1px solid var(--border);border-radius:4px;color:var(--ink2)">Dockerfile</span>
+      <span style="font-size:12px;padding:5px 12px;border:1px solid var(--border);border-radius:4px;color:var(--ink2)">SQLite</span>
+      <span style="font-size:12px;padding:5px 12px;border:1px solid var(--border);border-radius:4px;color:var(--ink2)">Non-exclusive license</span>
+    </div>
+
+    <form action="https://formsubmit.co/kanchan.g12@gmail.com" method="POST" style="max-width:400px;margin:0 auto;text-align:left">
+      <input type="hidden" name="_subject" value="RagaGuru Source Code Purchase — £100">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://ragaguru.online/thanks">
+      <input type="text" name="name" placeholder="Your name" required style="width:100%;padding:11px;border:1.5px solid var(--border);border-radius:8px;margin-bottom:10px;font-size:14px;font-family:inherit">
+      <input type="email" name="email" placeholder="Your email" required style="width:100%;padding:11px;border:1.5px solid var(--border);border-radius:8px;margin-bottom:10px;font-size:14px;font-family:inherit">
+      <textarea name="message" rows="2" placeholder="What are you building? (optional)" style="width:100%;padding:11px;border:1.5px solid var(--border);border-radius:8px;margin-bottom:14px;font-size:14px;font-family:inherit;resize:vertical"></textarea>
+      <button type="submit" style="width:100%;padding:13px;background:var(--saffron);color:#fff;border:none;border-radius:8px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit">Buy Source Code — £100</button>
+      <p style="font-size:11px;color:var(--ink3);text-align:center;margin-top:10px">I'll reply with payment details. Code delivered by email after payment.</p>
+    </form>
+  </div>
+</section>
+
+<div class="faq" id="faq">
+  <h2>FAQ</h2>
+  <div class="faq-item"><div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I try it before buying?</div><div class="faq-a">Yes. The demo on this site is the exact same code. Every feature works — pitch detection, tuner, lesson player, calibration. What you see is what you get.</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What do I get for £100?</div><div class="faq-a">The complete source code as a zip — Python/FastAPI backend, pitch detection engine, vanilla JS frontend, lesson JSON files, SQLite practice logger, and a Dockerfile. Non-exclusive license, no recurring fees, no support contract.</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I add my own music and lessons?</div><div class="faq-a">Yes. Lessons are JSON files — each note has a swara name, Western name, semitone, shruti cents, octave, and beats. Add Western scales, ragas, kritis, custom exercises — anything with pitched notes.</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does it work for Western music?</div><div class="faq-a">Yes. Switch temperament to Equal for standard Western tuning. The included C Major Scale demo has Twinkle Twinkle Little Star and Ode to Joy as example lessons. The pitch engine doesn't care about the tradition — it detects frequency.</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What's the tech stack?</div><div class="faq-a">Python 3.11, FastAPI, uvicorn, librosa (for audio transcription), SQLite via SQLAlchemy. Frontend is vanilla HTML/CSS/JS — no framework, no build step. Pitch detection runs client-side using Web Audio API autocorrelation.</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is support included?</div><div class="faq-a">No. The code is sold as-is. You deploy it, you maintain it. The code is clean and the demo proves it works — but there's no support contract, no bug fix commitment, no updates.</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I resell it?</div><div class="faq-a">No. The license is non-exclusive and non-transferable. You can deploy it for your clients and charge them to use your hosted version — but you cannot resell or redistribute the source code itself.</div></div>
+</div>
+
+<footer>
+  <p>Built by <a href="https://loveuad.com">LOVEUAD LTD</a> · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a></p>
+</footer>
+
+<script>
+const RAGAS = {
+  yaman_free: {name:'Yaman (Preview)', thaat:'Kalyan', time:'Evening', mood:'Serene, romantic'},
+  yaman: {name:'Yaman', thaat:'Kalyan', time:'Evening', mood:'Serene, romantic'},
+  bhupali: {name:'Bhupali', thaat:'Kalyan', time:'Night (first prahar)', mood:'Devotional, peaceful'},
+  bhairav: {name:'Bhairav', thaat:'Bhairav', time:'Morning', mood:'Solemn, meditative'},
+  desh: {name:'Desh', thaat:'Khamaj', time:'Night', mood:'Patriotic, romantic'},
+  purvi: {name:'Purvi', thaat:'Purvi', time:'Sunset', mood:'Serious, contemplative'},
+};
+const grid = document.getElementById('raga-grid');
+for (const [id, r] of Object.entries(RAGAS)) {
+  const a = document.createElement('a');
+  a.href = '/raga';
+  a.className = 'raga-card';
+  a.innerHTML = '<h3>'+r.name+'</h3><div class="meta">'+r.thaat+' thaat · '+r.time+'</div><div class="tags"><span class="tag">'+r.mood+'</span></div>';
+  grid.appendChild(a);
+}
+</script>
+<script>
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js').catch(()=>{});});
+}
+</script>
+</body>
+</html>

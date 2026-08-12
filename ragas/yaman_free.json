@@ -1,0 +1,1828 @@
+{
+  "id": "yaman_free",
+  "name": "Yaman (Free)",
+  "thaat": "Kalyan",
+  "jati": "Sampurna-Sampurna",
+  "time": "Evening, first prahar of night (7–10 pm)",
+  "mood": "Serene, romantic, expansive, devotional",
+  "vadi": "Ga",
+  "samvadi": "Ni",
+  "aaroha": [
+    {
+      "swara": "Sa",
+      "western": "C",
+      "octave": 0,
+      "semitone": 0,
+      "shruti_cents": 0,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Re",
+      "western": "D",
+      "octave": 0,
+      "semitone": 2,
+      "shruti_cents": 204,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Ga",
+      "western": "E",
+      "octave": 0,
+      "semitone": 4,
+      "shruti_cents": 386,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Má",
+      "western": "F#",
+      "octave": 0,
+      "semitone": 6,
+      "shruti_cents": 590,
+      "komal": false,
+      "tivra": true
+    },
+    {
+      "swara": "Pa",
+      "western": "G",
+      "octave": 0,
+      "semitone": 7,
+      "shruti_cents": 702,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Dha",
+      "western": "A",
+      "octave": 0,
+      "semitone": 9,
+      "shruti_cents": 906,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Ni",
+      "western": "B",
+      "octave": 0,
+      "semitone": 11,
+      "shruti_cents": 1088,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Sa",
+      "western": "C",
+      "octave": 1,
+      "semitone": 12,
+      "shruti_cents": 1200,
+      "komal": false,
+      "tivra": false
+    }
+  ],
+  "avaroha": [
+    {
+      "swara": "Sa",
+      "western": "C",
+      "octave": 1,
+      "semitone": 12,
+      "shruti_cents": 1200,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Ni",
+      "western": "B",
+      "octave": 0,
+      "semitone": 11,
+      "shruti_cents": 1088,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Dha",
+      "western": "A",
+      "octave": 0,
+      "semitone": 9,
+      "shruti_cents": 906,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Pa",
+      "western": "G",
+      "octave": 0,
+      "semitone": 7,
+      "shruti_cents": 702,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Má",
+      "western": "F#",
+      "octave": 0,
+      "semitone": 6,
+      "shruti_cents": 590,
+      "komal": false,
+      "tivra": true
+    },
+    {
+      "swara": "Ga",
+      "western": "E",
+      "octave": 0,
+      "semitone": 4,
+      "shruti_cents": 386,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Re",
+      "western": "D",
+      "octave": 0,
+      "semitone": 2,
+      "shruti_cents": 204,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Sa",
+      "western": "C",
+      "octave": 0,
+      "semitone": 0,
+      "shruti_cents": 0,
+      "komal": false,
+      "tivra": false
+    }
+  ],
+  "pakad": [
+    {
+      "swara": "Ni",
+      "western": "B",
+      "octave": -1,
+      "semitone": -1,
+      "shruti_cents": -112,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Re",
+      "western": "D",
+      "octave": 0,
+      "semitone": 2,
+      "shruti_cents": 204,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Ga",
+      "western": "E",
+      "octave": 0,
+      "semitone": 4,
+      "shruti_cents": 386,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Re",
+      "western": "D",
+      "octave": 0,
+      "semitone": 2,
+      "shruti_cents": 204,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Sa",
+      "western": "C",
+      "octave": 0,
+      "semitone": 0,
+      "shruti_cents": 0,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Pa",
+      "western": "G",
+      "octave": 0,
+      "semitone": 7,
+      "shruti_cents": 702,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Má",
+      "western": "F#",
+      "octave": 0,
+      "semitone": 6,
+      "shruti_cents": 590,
+      "komal": false,
+      "tivra": true
+    },
+    {
+      "swara": "Ga",
+      "western": "E",
+      "octave": 0,
+      "semitone": 4,
+      "shruti_cents": 386,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Re",
+      "western": "D",
+      "octave": 0,
+      "semitone": 2,
+      "shruti_cents": 204,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Sa",
+      "western": "C",
+      "octave": 0,
+      "semitone": 0,
+      "shruti_cents": 0,
+      "komal": false,
+      "tivra": false
+    }
+  ],
+  "swaras_used": [
+    {
+      "swara": "Sa",
+      "western": "C",
+      "octave": 0,
+      "semitone": 0,
+      "shruti_cents": 0,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Re",
+      "western": "D",
+      "octave": 0,
+      "semitone": 2,
+      "shruti_cents": 204,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Ga",
+      "western": "E",
+      "octave": 0,
+      "semitone": 4,
+      "shruti_cents": 386,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Má",
+      "western": "F#",
+      "octave": 0,
+      "semitone": 6,
+      "shruti_cents": 590,
+      "komal": false,
+      "tivra": true
+    },
+    {
+      "swara": "Pa",
+      "western": "G",
+      "octave": 0,
+      "semitone": 7,
+      "shruti_cents": 702,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Dha",
+      "western": "A",
+      "octave": 0,
+      "semitone": 9,
+      "shruti_cents": 906,
+      "komal": false,
+      "tivra": false
+    },
+    {
+      "swara": "Ni",
+      "western": "B",
+      "octave": 0,
+      "semitone": 11,
+      "shruti_cents": 1088,
+      "komal": false,
+      "tivra": false
+    }
+  ],
+  "chalan": [
+    [
+      {
+        "swara": "Ni",
+        "western": "B",
+        "octave": -1,
+        "semitone": -1,
+        "shruti_cents": -112,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Re",
+        "western": "D",
+        "octave": 0,
+        "semitone": 2,
+        "shruti_cents": 204,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Ga",
+        "western": "E",
+        "octave": 0,
+        "semitone": 4,
+        "shruti_cents": 386,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Má",
+        "western": "F#",
+        "octave": 0,
+        "semitone": 6,
+        "shruti_cents": 590,
+        "komal": false,
+        "tivra": true
+      },
+      {
+        "swara": "Re",
+        "western": "D",
+        "octave": 0,
+        "semitone": 2,
+        "shruti_cents": 204,
+        "komal": false,
+        "tivra": false
+      }
+    ],
+    [
+      {
+        "swara": "Ga",
+        "western": "E",
+        "octave": 0,
+        "semitone": 4,
+        "shruti_cents": 386,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Má",
+        "western": "F#",
+        "octave": 0,
+        "semitone": 6,
+        "shruti_cents": 590,
+        "komal": false,
+        "tivra": true
+      },
+      {
+        "swara": "Dha",
+        "western": "A",
+        "octave": 0,
+        "semitone": 9,
+        "shruti_cents": 906,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Ni",
+        "western": "B",
+        "octave": 0,
+        "semitone": 11,
+        "shruti_cents": 1088,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Sa",
+        "western": "C",
+        "octave": 1,
+        "semitone": 12,
+        "shruti_cents": 1200,
+        "komal": false,
+        "tivra": false
+      }
+    ],
+    [
+      {
+        "swara": "Sa",
+        "western": "C",
+        "octave": 1,
+        "semitone": 12,
+        "shruti_cents": 1200,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Ni",
+        "western": "B",
+        "octave": 0,
+        "semitone": 11,
+        "shruti_cents": 1088,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Dha",
+        "western": "A",
+        "octave": 0,
+        "semitone": 9,
+        "shruti_cents": 906,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Pa",
+        "western": "G",
+        "octave": 0,
+        "semitone": 7,
+        "shruti_cents": 702,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Má",
+        "western": "F#",
+        "octave": 0,
+        "semitone": 6,
+        "shruti_cents": 590,
+        "komal": false,
+        "tivra": true
+      },
+      {
+        "swara": "Ga",
+        "western": "E",
+        "octave": 0,
+        "semitone": 4,
+        "shruti_cents": 386,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Má",
+        "western": "F#",
+        "octave": 0,
+        "semitone": 6,
+        "shruti_cents": 590,
+        "komal": false,
+        "tivra": true
+      },
+      {
+        "swara": "Re",
+        "western": "D",
+        "octave": 0,
+        "semitone": 2,
+        "shruti_cents": 204,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Sa",
+        "western": "C",
+        "octave": 0,
+        "semitone": 0,
+        "shruti_cents": 0,
+        "komal": false,
+        "tivra": false
+      }
+    ],
+    [
+      {
+        "swara": "Re",
+        "western": "D",
+        "octave": 0,
+        "semitone": 2,
+        "shruti_cents": 204,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Ga",
+        "western": "E",
+        "octave": 0,
+        "semitone": 4,
+        "shruti_cents": 386,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Má",
+        "western": "F#",
+        "octave": 0,
+        "semitone": 6,
+        "shruti_cents": 590,
+        "komal": false,
+        "tivra": true
+      },
+      {
+        "swara": "Pa",
+        "western": "G",
+        "octave": 0,
+        "semitone": 7,
+        "shruti_cents": 702,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Má",
+        "western": "F#",
+        "octave": 0,
+        "semitone": 6,
+        "shruti_cents": 590,
+        "komal": false,
+        "tivra": true
+      },
+      {
+        "swara": "Ga",
+        "western": "E",
+        "octave": 0,
+        "semitone": 4,
+        "shruti_cents": 386,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Re",
+        "western": "D",
+        "octave": 0,
+        "semitone": 2,
+        "shruti_cents": 204,
+        "komal": false,
+        "tivra": false
+      },
+      {
+        "swara": "Sa",
+        "western": "C",
+        "octave": 0,
+        "semitone": 0,
+        "shruti_cents": 0,
+        "komal": false,
+        "tivra": false
+      }
+    ]
+  ],
+  "ornaments": {
+    "meend": [
+      "Ga glides to MA and back — the signature sweep of Yaman",
+      "Ni(mandra) to Ga meend in slow aalap"
+    ],
+    "kan": [
+      "MA taken with a kan (grace) of Ga",
+      "Ni with a kan of Dha"
+    ],
+    "gamak": [
+      "Heavy Ga and Ni in fast taans"
+    ],
+    "andolan": []
+  },
+  "rules": [
+    "Only tivra Ma (F#). Shuddha Ma is forbidden.",
+    "Sa and Pa are often skipped in aaroha: Ni(.) Re Ga MA Dha Ni Sa'.",
+    "Ga–MA and Ni–Re are the pillars; rest on Ga and Ni."
+  ],
+  "practices": [
+    [
+      [
+        ",N",
+        "R"
+      ],
+      [
+        ",N",
+        "R",
+        "G"
+      ],
+      [
+        ",N",
+        "R",
+        "G",
+        "M"
+      ],
+      [
+        ",N",
+        "R",
+        "G",
+        "M",
+        "P"
+      ],
+      [
+        "R",
+        "G"
+      ],
+      [
+        "R",
+        "G",
+        "M"
+      ],
+      [
+        "R",
+        "G",
+        "M",
+        "P"
+      ],
+      [
+        "R",
+        "G",
+        "M",
+        "P",
+        "D"
+      ],
+      [
+        "G",
+        "M"
+      ],
+      [
+        "G",
+        "M",
+        "P"
+      ],
+      [
+        "G",
+        "M",
+        "P",
+        "D"
+      ],
+      [
+        "G",
+        "M",
+        "P",
+        "D",
+        "N"
+      ],
+      [
+        "M",
+        "P"
+      ],
+      [
+        "M",
+        "P",
+        "D"
+      ],
+      [
+        "M",
+        "P",
+        "D",
+        "N"
+      ],
+      [
+        "M",
+        "P",
+        "D",
+        "N",
+        "S'"
+      ],
+      [
+        "P",
+        "D",
+        "N",
+        "S'"
+      ],
+      [
+        "D",
+        "N",
+        "S'"
+      ],
+      [
+        "N",
+        "S'"
+      ],
+      [
+        "S'",
+        "N"
+      ],
+      [
+        "S'",
+        "N",
+        "D"
+      ],
+      [
+        "S'",
+        "N",
+        "D",
+        "P"
+      ],
+      [
+        "N",
+        "D",
+        "P",
+        "M"
+      ],
+      [
+        "D",
+        "P",
+        "M",
+        "G"
+      ],
+      [
+        "P",
+        "M",
+        "G",
+        "R"
+      ],
+      [
+        "M",
+        "G",
+        "R",
+        "S"
+      ],
+      [
+        "G",
+        "R",
+        "S"
+      ],
+      [
+        "R",
+        "S"
+      ],
+      [
+        ",N",
+        "S"
+      ],
+      [
+        "S"
+      ]
+    ]
+  ],
+  "lessons": [
+    {
+      "number": 1,
+      "title": "Aroha — ascending phrases",
+      "instruction": "Climb the raga step by step. Hold each swara steady before moving.",
+      "notes": [
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": -1,
+          "semitone": -1,
+          "shruti_cents": -112,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": -1,
+          "semitone": -1,
+          "shruti_cents": -112,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": -1,
+          "semitone": -1,
+          "shruti_cents": -112,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": -1,
+          "semitone": -1,
+          "shruti_cents": -112,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": 0,
+          "semitone": 11,
+          "shruti_cents": 1088,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": 0,
+          "semitone": 11,
+          "shruti_cents": 1088,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": 0,
+          "semitone": 11,
+          "shruti_cents": 1088,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 1,
+          "semitone": 12,
+          "shruti_cents": 1200,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": 0,
+          "semitone": 11,
+          "shruti_cents": 1088,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 1,
+          "semitone": 12,
+          "shruti_cents": 1200,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": 0,
+          "semitone": 11,
+          "shruti_cents": 1088,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 1,
+          "semitone": 12,
+          "shruti_cents": 1200,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": 0,
+          "semitone": 11,
+          "shruti_cents": 1088,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 1,
+          "semitone": 12,
+          "shruti_cents": 1200,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 1,
+          "semitone": 12,
+          "shruti_cents": 1200,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": 0,
+          "semitone": 11,
+          "shruti_cents": 1088,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 1,
+          "semitone": 12,
+          "shruti_cents": 1200,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": 0,
+          "semitone": 11,
+          "shruti_cents": 1088,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 1,
+          "semitone": 12,
+          "shruti_cents": 1200,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": 0,
+          "semitone": 11,
+          "shruti_cents": 1088,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": 0,
+          "semitone": 11,
+          "shruti_cents": 1088,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Dha",
+          "western": "A",
+          "octave": 0,
+          "semitone": 9,
+          "shruti_cents": 906,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Pa",
+          "western": "G",
+          "octave": 0,
+          "semitone": 7,
+          "shruti_cents": 702,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ma",
+          "western": "F",
+          "octave": 0,
+          "semitone": 5,
+          "shruti_cents": 498,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 0,
+          "semitone": 0,
+          "shruti_cents": 0,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ga",
+          "western": "E",
+          "octave": 0,
+          "semitone": 4,
+          "shruti_cents": 386,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 0,
+          "semitone": 0,
+          "shruti_cents": 0,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Re",
+          "western": "D",
+          "octave": 0,
+          "semitone": 2,
+          "shruti_cents": 204,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 0,
+          "semitone": 0,
+          "shruti_cents": 0,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Ni",
+          "western": "B",
+          "octave": -1,
+          "semitone": -1,
+          "shruti_cents": -112,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 0,
+          "semitone": 0,
+          "shruti_cents": 0,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        },
+        {
+          "swara": "Sa",
+          "western": "C",
+          "octave": 0,
+          "semitone": 0,
+          "shruti_cents": 0,
+          "komal": false,
+          "tivra": false,
+          "beats": 2
+        },
+        {
+          "rest": true
+        }
+      ]
+    }
+  ]
+}

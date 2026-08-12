@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google" content="notranslate">
+<title>RagaGuru — Practice</title>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#E8821A">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/static/icons/favicon-16.png">
+<link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FEFBF6;--surface:#FFF8EE;--card:#FFFFFF;--border:#EDE4D3;
+  --ink:#1A1206;--ink2:#5C4A2A;--ink3:#9A8060;
+  --saffron:#E8821A;--saffron2:#C46A0A;--indigo:#3D2B8E;
+  --green:#2E7D52;--red:#C0392B;--amber:#D4870F;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.6}
+a{color:var(--saffron);text-decoration:none}
+.topnav{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid var(--border);background:#fff}
+.logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:900}
+.logo em{color:var(--saffron);font-style:italic}
+.topnav a{font-size:13px;color:var(--ink2)}
+.wrap{max-width:700px;margin:0 auto;padding:20px;display:flex;flex-direction:column;gap:14px}
+select{padding:9px 10px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:14px;background:#fff;cursor:pointer}
+.pick-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border:1px solid var(--border);border-radius:12px;padding:12px 16px}
+.pick-row label{font-size:12px;color:var(--ink2);font-weight:600;white-space:nowrap}
+.pick-row select{flex:1;min-width:160px}
+.sa-readout{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--green);white-space:nowrap}
+
+
+.lesson-header{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.lh-num{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--saffron);letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.lh-title{font-family:'Playfair Display',serif;font-size:20px;margin-bottom:6px}
+.lh-instr{font-size:13px;color:var(--ink2);line-height:1.6}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button.btn{font-family:inherit;font-size:14px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--border);background:#fff;cursor:pointer;font-weight:500;transition:all .12s}
+button.btn.primary{background:var(--saffron);color:#fff;border-color:var(--saffron)}
+button.btn.primary:hover{background:var(--saffron2)}
+button.btn.next{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+button.btn:hover{border-color:var(--ink3)}
+button.btn:disabled{opacity:.45;cursor:not-allowed}
+.active-line-box{background:rgba(232,130,26,0.06);border:1.5px solid var(--saffron);border-radius:12px;padding:16px}
+.al-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--saffron2);margin-bottom:10px}
+.al-notes{display:flex;gap:8px;flex-wrap:wrap}
+.note-pill{display:inline-flex;flex-direction:column;align-items:center;min-width:48px;padding:8px 8px;border-radius:8px;border:1.5px solid var(--border);background:#fff;transition:all .15s}
+.note-pill .np-sargam{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;line-height:1}
+.note-pill .np-west{font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--ink3);margin-top:2px}
+.note-pill .np-dots{font-size:8px;color:var(--ink3);letter-spacing:-1px;margin-top:1px;opacity:0.6}
+.note-pill.cur{border-color:var(--saffron);background:rgba(232,130,26,0.15);transform:scale(1.08)}
+.note-pill.intune{border-color:var(--green);background:rgba(46,125,82,0.1)}
+.tuner{background:#fff;border:1px solid var(--border);border-radius:12px;padding:20px;text-align:center}
+.tgt-big{font-family:'Playfair Display',serif;font-size:64px;font-weight:900;line-height:1;color:var(--ink3);transition:color .1s}
+.tgt-west{font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:700;color:var(--ink2);margin-top:2px}
+.state-intune .tgt-big{color:var(--green)}
+.state-sharp .tgt-big,.state-flat .tgt-big{color:var(--amber)}
+.state-off .tgt-big{color:var(--red)}
+.gauge-wrap{margin:12px auto 4px;max-width:280px}
+.gauge{height:10px;background:var(--border);border-radius:6px;position:relative}
+.needle{position:absolute;top:-4px;width:4px;height:18px;border-radius:2px;background:var(--ink);left:50%;transform:translateX(-50%);transition:left .07s,background .07s}
+.cents-txt{font-size:12px;color:var(--ink3);margin-top:3px}
+.you-txt{font-size:13px;color:var(--ink2);margin-top:5px;min-height:18px}
+.progress-bar{height:4px;background:var(--border);border-radius:3px;overflow:hidden;margin-top:10px}
+.progress-bar i{display:block;height:100%;background:var(--saffron);width:0;transition:width .2s}
+.all-lines{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px}
+.al-title{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--ink3);margin-bottom:10px}
+.line-list{display:flex;flex-direction:column;gap:6px}
+.line-item{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;border:1.5px solid var(--border);background:var(--surface);cursor:pointer;transition:all .12s;font-size:13px}
+.line-item:hover{border-color:var(--saffron)}
+.line-item.current-line{border-color:var(--saffron);background:rgba(232,130,26,0.08);font-weight:600}
+.line-item .li-num{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--ink3);min-width:16px}
+
+
+
+
+
+
+
+
+
+.result-box{background:#fff;border:1px solid var(--border);border-radius:12px;padding:20px;text-align:center}
+.result-box .rb-title{font-family:'Playfair Display',serif;font-size:22px;margin-bottom:8px}
+.result-box .rb-sub{font-size:14px;color:var(--ink2)}
+</style>
+</head>
+<body>
+
+
+
+
+<nav class="topnav">
+  <div class="logo">♩ Raga<em>Guru</em></div>
+  <div style="display:flex;gap:16px;align-items:center">
+    <a href="/">Home</a>
+    
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <div class="pick-row">
+    <label>Raga</label>
+    <select id="ragaSel"></select>
+    <label>Lesson</label>
+    <select id="lessonSel"></select>
+  </div>
+
+  
+
+  <div class="pick-row">
+    <label>Your Sa</label>
+    <select id="saSel"></select>
+    <select id="tempSel">
+      <option value="shruti">Shruti (authentic)</option>
+      <option value="equal">Equal (keyboard)</option>
+    </select>
+    <button class="btn" id="calBtn" onclick="manualCalibrate()">🎤 Calibrate Sa</button>
+    <span id="saReadout" class="sa-readout"></span>
+  </div>
+
+  <div class="lesson-header">
+    <div class="lh-num" id="lhNum">Lesson 1</div>
+    <div class="lh-title" id="lhTitle">Loading…</div>
+    <div class="lh-instr" id="lhInstr"></div>
+  </div>
+
+  <div class="controls">
+    <button class="btn primary" id="trainBtn" onclick="startTrain()">▶ Train</button>
+    <button class="btn" id="playBtn" onclick="startPlay()">♪ Play</button>
+    <button class="btn" id="stopBtn" onclick="stopAll()">■ Stop</button>
+    <button class="btn next" id="nextBtn" onclick="nextLine()">Next line →</button>
+  </div>
+
+  <div class="active-line-box">
+    <div class="al-label" id="alLabel">Line 1 of 1</div>
+    <div class="al-notes" id="alNotes"></div>
+  </div>
+
+  <div class="tuner" id="stage">
+    <div class="tgt-big" id="tgt">Sa</div>
+    <div class="tgt-west" id="tgtWest"></div>
+    <div class="gauge-wrap"><div class="gauge"><i class="needle" id="needle"></i></div></div>
+    <div class="cents-txt" id="centTxt">—</div>
+    <div class="you-txt" id="youTxt">Select a lesson and press Train</div>
+    <div class="progress-bar"><i id="prog"></i></div>
+  </div>
+
+  <div class="all-lines">
+    <div class="al-title">All lines — click any line to jump to it</div>
+    <div class="line-list" id="lineList"></div>
+  </div>
+
+  <div id="result" style="display:none">
+    <div class="result-box">
+      <div class="rb-title">Lesson complete 🎉</div>
+      <div class="rb-sub">Well done. Pick the next lesson or repeat this one.</div>
+    </div>
+  </div>
+
+</div>
+
+
+<script>
+const API = location.hostname==='localhost' ? 'http://localhost:8080' : '';
+const RAGA_IDS = ['c_major_scale','yaman_free','yaman','bhupali','bhairav','desh','purvi'];
+const RAGA_LABELS = {
+  c_major_scale:'C Major Scale (Western)', yaman_free:'Yaman (Preview)', yaman:'Yaman Full', bhupali:'Bhupali',
+  bhairav:'Bhairav', desh:'Desh', purvi:'Purvi',
+};
+const WEST = ['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+
+let raga=null, saHz=130.81, temperament='shruti';
+let seq=[], lines=[];
+let holdAcc=0, lastTs=0, running=false, mode=null, practiceLoopCount=1;
+let audioCtx=null, analyser=null, micStream=null, rafId=null, calAF=null;
+let calibrated=false, currentLesson=null;
+let currentLine=0, lineIdx=0;
+
+function noteCents(n){ return temperament==='equal' ? n.semitone*100 : n.shruti_cents; }
+function noteHz(n){ return saHz*Math.pow(2,noteCents(n)/1200); }
+function hzToWest(hz){ const m=Math.round(69+12*Math.log2(hz/440)); return WEST[(m%12+12)%12]+(Math.floor(m/12)-1); }
+
+async function loadRaga(id){
+  stopAll();
+  const r=await fetch(`${API}/api/raga/${id}`);
+  if(!r.ok) return;
+  raga=await r.json();
+  renderLessonSelect();
+  if(raga.lessons&&raga.lessons.length) pickLesson(0);
+}
+
+function renderLessonSelect(){
+  const sel=document.getElementById('lessonSel');
+  if(!raga.lessons||!raga.lessons.length){sel.innerHTML='<option>No lessons</option>';return;}
+  sel.innerHTML=raga.lessons.map((l,i)=>`<option value="${i}">Lesson ${l.number}: ${l.title}</option>`).join('');
+  sel.onchange=()=>pickLesson(parseInt(sel.value));
+}
+
+function pickLesson(i){
+  if(!raga||!raga.lessons) return;
+  const l=raga.lessons[i]; if(!l) return;
+  currentLesson=l;
+  stopAll();
+  document.getElementById('lessonSel').value=i;
+  document.getElementById('lhNum').textContent=`Lesson ${l.number} of ${raga.lessons.length}`;
+  document.getElementById('lhTitle').textContent=l.title;
+  document.getElementById('lhInstr').textContent=l.instruction;
+  buildFromLesson(l);
+  currentLine=0; lineIdx=0;
+  renderActiveLine();
+  renderLineList();
+  resetStage();
+}
+
+function buildFromLesson(l){
+  const allNotes=l.notes||[];
+  lines=[];
+  let cur=[];
+  for(const note of allNotes){
+    if(note.rest){ if(cur.length){lines.push(cur);cur=[];} }
+    else cur.push({...note, cents:noteCents(note), hz:noteHz(note)});
+  }
+  if(cur.length) lines.push(cur);
+  seq=lines.flat();
+}
+
+function renderActiveLine(){
+  const line=lines[currentLine]||[];
+  document.getElementById('alLabel').textContent=`Line ${currentLine+1} of ${lines.length}`;
+  document.getElementById('alNotes').innerHTML=line.map((n,ni)=>{
+    const cls='note-pill notranslate'+(ni===lineIdx?' cur':ni<lineIdx?' intune':'');
+    return `<div class="${cls}" translate="no" spellcheck="false" autocorrect="off" lang="und" id="np-${ni}">
+      <span class="np-sargam notranslate" translate="no">${n.swara}</span>
+      <span class="np-west notranslate" translate="no">${hzToWest(n.hz)}</span>
+      <span class="np-dots">${'·'.repeat(Math.max(1,Math.min(n.beats,6)))}</span>
+    </div>`;
+  }).join('');
+  if(line[lineIdx]) setTargetLabels(line[lineIdx]);
+}
+
+function renderLineList(){
+  const el=document.getElementById('lineList');
+  el.innerHTML=lines.map((line,li)=>
+    `<div class="line-item${li===currentLine?' current-line':''}" onclick="selectLine(${li})">
+      <span class="li-num">${li+1}</span>
+      <span class="notranslate" translate="no">${line.map(n=>n.swara).join(' ')}</span>
+    </div>`).join('');
+}
+
+function selectLine(li){
+  if(li<0||li>=lines.length) return;
+  currentLine=li; lineIdx=0; holdAcc=0;
+  renderActiveLine();
+  renderLineList();
+  document.getElementById('youTxt').textContent = running && mode==='train'
+    ? 'Sing or play the highlighted note…' : 'Press Train to start';
+  setState('idle');
+}
+
+function nextLine(){
+  selectLine(Math.min(currentLine+1, lines.length-1));
+}
+
+async function startAudio(){
+  if(audioCtx) return;
+  audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+  micStream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+  const src=audioCtx.createMediaStreamSource(micStream);
+  analyser=audioCtx.createAnalyser();analyser.fftSize=2048;
+  src.connect(analyser);
+}
+
+function detectPitch(buf,sr){
+  const N=buf.length;let rms=0;
+  for(let i=0;i<N;i++) rms+=buf[i]*buf[i];
+  rms=Math.sqrt(rms/N); if(rms<0.01) return -1;
+  let r1=0,thres=0.2;
+  for(let i=0;i<N/2;i++) if(Math.abs(buf[i])<thres){r1=i;break;}
+  let r2=N-1;
+  for(let i=1;i<N/2;i++) if(Math.abs(buf[N-i])<thres){r2=N-i;break;}
+  buf=buf.slice(r1,r2); const M=buf.length;
+  const c=new Array(M).fill(0);
+  for(let i=0;i<M;i++) for(let j=0;j<M-i;j++) c[i]+=buf[j]*buf[j+i];
+  let d=0; while(c[d]>c[d+1]) d++;
+  let maxv=-1,maxp=-1;
+  for(let i=d;i<M;i++) if(c[i]>maxv){maxv=c[i];maxp=i;}
+  if(maxp<1) return -1;
+  const x1=c[maxp-1],x2=c[maxp],x3=c[maxp+1]||0;
+  const a=(x1+x3-2*x2)/2,b=(x3-x1)/2;
+  let T0=maxp; if(a) T0=maxp-b/(2*a);
+  return sr/T0;
+}
+
+async function calibrateSa(){
+  setState('idle');
+  document.getElementById('tgt').textContent='Sa';
+  document.getElementById('tgtWest').textContent='';
+  document.getElementById('youTxt').textContent='Calibrating — play and hold your Sa';
+  const t0=performance.now(); let samples=[];
+  return await new Promise(resolve=>{
+    (function loop(){
+      if(!running){resolve(false);return;}
+      const buf=new Float32Array(analyser.fftSize);
+      analyser.getFloatTimeDomainData(buf);
+      const hz=detectPitch(buf,audioCtx.sampleRate);
+      const now=performance.now();
+      if(hz>=60&&hz<=1000){
+        samples.push({t:now,hz});
+        while(samples.length&&now-samples[0].t>1300) samples.shift();
+        const hzs=samples.map(x=>x.hz);
+        const spread=1200*Math.log2(Math.max(...hzs)/Math.min(...hzs));
+        document.getElementById('youTxt').textContent='Hold your Sa steady… '+hz.toFixed(1)+' Hz';
+        if(samples.length>8&&spread<45){
+          const sorted=[...hzs].sort((a,b)=>a-b);
+          saHz=sorted[Math.floor(sorted.length/2)];
+          calibrated=true;
+          if(currentLesson) buildFromLesson(currentLesson);
+          renderActiveLine(); renderLineList();
+          const w=hzToWest(saHz);
+          document.getElementById('saReadout').textContent='✓ Sa = '+saHz.toFixed(1)+' Hz ('+w+')';
+          document.getElementById('youTxt').textContent='Sa calibrated: '+saHz.toFixed(1)+' Hz ('+w+')';
+          resolve(true);return;
+        }
+      } else {
+        document.getElementById('youTxt').textContent='Play and hold your Sa (tonic)…';
+      }
+      if(now-t0>12000){document.getElementById('youTxt').textContent='Could not detect — using current Sa.';resolve(false);return;}
+      calAF=requestAnimationFrame(loop);
+    })();
+  });
+}
+
+async function manualCalibrate(){
+  try{await startAudio();}catch(e){document.getElementById('youTxt').textContent='Allow microphone to calibrate.';return;}
+  running=true;mode='cal';
+  await calibrateSa();
+  stopAll();
+}
+
+async function startTrain(){
+  if(!lines.length){document.getElementById('youTxt').textContent='Pick a lesson first.';return;}
+  try{await startAudio();}catch(e){document.getElementById('youTxt').textContent='Microphone blocked.';return;}
+  running=true;mode='train';
+  document.getElementById('result').style.display='none';
+  if(!calibrated){ await calibrateSa(); if(!running) return; }
+  lineIdx=0; holdAcc=0; lastTs=performance.now(); practiceLoopCount=1;
+  renderActiveLine(); renderLineList();
+  document.getElementById('youTxt').textContent='Sing or play the highlighted note…';
+  loopTrain();
+}
+
+function loopTrain(){
+  if(!running||mode!=='train') return;
+  const line=lines[currentLine]||[];
+  const tgt=line[lineIdx];
+  if(!tgt){ rafId=requestAnimationFrame(loopTrain); return; }
+  const buf=new Float32Array(analyser.fftSize);
+  analyser.getFloatTimeDomainData(buf);
+  const hz=detectPitch(buf,audioCtx.sampleRate);
+  const now=performance.now(),dt=now-lastTs;lastTs=now;
+  setTargetLabels(tgt);
+  const doneNotes=lines.slice(0,currentLine).reduce((s,l)=>s+l.length,0)+lineIdx;
+  document.getElementById('prog').style.width=(doneNotes/seq.length*100)+'%';
+  if(hz>0){
+    let cents=1200*Math.log2(hz/saHz);
+    let off=cents-tgt.cents;
+    while(off>600) off-=1200; while(off<-600) off+=1200;
+    updateGauge(off);
+    document.getElementById('youTxt').textContent='You: '+hzToWest(hz)+' · '+hz.toFixed(1)+' Hz';
+    if(Math.abs(off)<=25){
+      setState('intune'); holdAcc+=dt;
+      const holdNeeded=550*(tgt.beats>=4?1.4:tgt.beats<=1?0.5:1);
+      if(holdAcc>=holdNeeded){
+        const pill=document.getElementById(`np-${lineIdx}`);
+        if(pill){ pill.classList.remove('cur'); pill.classList.add('intune'); }
+        lineIdx++; holdAcc=0;
+        if(lineIdx>=line.length){
+          practiceLoopCount++;
+          lineIdx=0;
+          document.querySelectorAll('.note-pill').forEach(p=>p.classList.remove('intune'));
+          const first=document.getElementById('np-0');
+          if(first) first.classList.add('cur');
+          setTargetLabels(line[0]);
+          document.getElementById('youTxt').textContent=`Loop ${practiceLoopCount} — sing or play the highlighted note…`;
+          setState('intune');
+        } else {
+          const next=document.getElementById(`np-${lineIdx}`);
+          if(next) next.classList.add('cur');
+          setTargetLabels(line[lineIdx]);
+        }
+      }
+    } else {
+      holdAcc=Math.max(0,holdAcc-dt*0.4);
+      setState(off>0?'sharp':'flat');
+    }
+  } else {
+    setState('idle');
+    document.getElementById('youTxt').textContent='Sing or play the highlighted note…';
+  }
+  rafId=requestAnimationFrame(loopTrain);
+}
+
+async function startPlay(){
+  if(!lines.length){document.getElementById('youTxt').textContent='Pick a lesson first.';return;}
+  if(!audioCtx) audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+  mode='play';running=true;
+  const unit=380;
+  for(let li=currentLine; li<lines.length && running; li++){
+    currentLine=li;
+    const line=lines[li]||[];
+    renderLineList();
+    document.getElementById('youTxt').textContent='Playing line '+(li+1)+' of '+lines.length+'…';
+    for(let i=0;i<line.length&&running;i++){
+      lineIdx=i;
+      renderActiveLine();
+      document.querySelectorAll('.note-pill').forEach(p=>p.classList.remove('cur'));
+      document.getElementById(`np-${i}`)?.classList.add('cur');
+      setTargetLabels(line[i]); setState('intune');
+      document.getElementById('youTxt').textContent='Line '+(li+1)+' — '+line[i].swara+' ('+hzToWest(line[i].hz)+')';
+      document.getElementById('prog').style.width=(i/line.length*100)+'%';
+      beep(line[i].hz,line[i].beats*unit);
+      await sleep(line[i].beats*unit+60);
+    }
+  }
+  if(running){ setState('idle'); document.getElementById('youTxt').textContent='Playback done — all lines complete.'; running=false; mode=null; }
+}
+
+function beep(hz,ms){
+  const o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type='sine';o.frequency.value=hz;
+  g.gain.setValueAtTime(0,audioCtx.currentTime);
+  g.gain.linearRampToValueAtTime(0.2,audioCtx.currentTime+0.02);
+  g.gain.setValueAtTime(0.2,audioCtx.currentTime+ms/1000-0.05);
+  g.gain.linearRampToValueAtTime(0,audioCtx.currentTime+ms/1000);
+  o.connect(g).connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+ms/1000);
+}
+
+function stopAll(){
+  running=false;mode=null;
+  if(rafId){cancelAnimationFrame(rafId);rafId=null;}
+  if(calAF){cancelAnimationFrame(calAF);calAF=null;}
+  setState('idle');
+}
+
+function setState(s){ document.getElementById('stage').className='tuner state-'+s; }
+function setTargetLabels(n){
+  document.getElementById('tgt').textContent=n.swara;
+  document.getElementById('tgtWest').textContent=hzToWest(n.hz)+' · '+n.hz.toFixed(1)+' Hz';
+}
+function updateGauge(off){
+  const clamp=Math.max(-50,Math.min(50,off));
+  const nd=document.getElementById('needle');
+  nd.style.left=(50+clamp)+'%';
+  nd.style.background=Math.abs(off)<=25?'var(--green)':(Math.abs(off)<=45?'var(--amber)':'var(--red)');
+  document.getElementById('centTxt').textContent=(off>0?'+':'')+Math.round(off)+' cents '+(Math.abs(off)<=25?'✓ in tune':off>0?'sharp':'flat');
+}
+function resetStage(){
+  document.getElementById('prog').style.width='0';
+  document.getElementById('centTxt').textContent='—';
+  document.getElementById('youTxt').textContent='Press Train to start';
+  document.getElementById('result').style.display='none';
+  setState('idle');
+}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+
+function fillSa(){
+  const sel=document.getElementById('saSel');
+  const opts=[
+    ['G2 · 98.0',98.00],['A2 · 110.0',110.00],['B2 · 123.5',123.47],
+    ['C3 · 130.8',130.81],['D3 · 146.8',146.83],['E3 · 164.8',164.81],
+    ['F3 · 174.6',174.61],['G3 · 196.0',196.00],['A3 · 220.0',220.00],
+    ['B3 · 246.9',246.94],['C4 · 261.6',261.63],['D4 · 293.7',293.66],
+  ];
+  sel.innerHTML=opts.map(([l,v])=>`<option value="${v}"${v===130.81?' selected':''}>${l}</option>`).join('');
+}
+
+async function init(){
+  const rs=document.getElementById('ragaSel');
+  rs.innerHTML=RAGA_IDS.map(id=>{
+    const label = RAGA_LABELS[id]||id;
+    return '<option value="'+id+'">'+label+'</option>';
+  }).join('');
+  fillSa();
+  rs.onchange=()=>loadRaga(rs.value);
+  document.getElementById('saSel').onchange=e=>{
+    saHz=parseFloat(e.target.value); calibrated=true;
+    document.getElementById('saReadout').textContent='Sa = '+saHz.toFixed(1)+' Hz';
+    if(currentLesson) buildFromLesson(currentLesson);
+    renderActiveLine(); renderLineList();
+  };
+  document.getElementById('tempSel').onchange=e=>{
+    temperament=e.target.value;
+    if(currentLesson) buildFromLesson(currentLesson);
+    renderActiveLine(); renderLineList();
+  };
+  await loadRaga(RAGA_IDS[0]);
+}
+
+init();
+</script>
+<script>
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>{
+    navigator.serviceWorker.register('/sw.js').catch(()=>{});
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+{
+  "id": "c_major_scale",
+  "name": "C Major Scale",
+  "thaat": "Western",
+  "jati": "Heptatonic",
+  "time": "Any",
+  "mood": "Bright, foundational",
+  "vadi": "C",
+  "samvadi": "G",
+  "aaroha": [
+    {"swara":"Sa","western":"C","octave":0,"semitone":0,"shruti_cents":0,"komal":false,"tivra":false},
+    {"swara":"Re","western":"D","octave":0,"semitone":2,"shruti_cents":200,"komal":false,"tivra":false},
+    {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false},
+    {"swara":"Ma","western":"F","octave":0,"semitone":5,"shruti_cents":500,"komal":false,"tivra":false},
+    {"swara":"Pa","western":"G","octave":0,"semitone":7,"shruti_cents":700,"komal":false,"tivra":false},
+    {"swara":"Dha","western":"A","octave":0,"semitone":9,"shruti_cents":900,"komal":false,"tivra":false},
+    {"swara":"Ni","western":"B","octave":0,"semitone":11,"shruti_cents":1100,"komal":false,"tivra":false},
+    {"swara":"Sa","western":"C","octave":1,"semitone":12,"shruti_cents":1200,"komal":false,"tivra":false}
+  ],
+  "avaroha": [
+    {"swara":"Sa","western":"C","octave":1,"semitone":12,"shruti_cents":1200,"komal":false,"tivra":false},
+    {"swara":"Ni","western":"B","octave":0,"semitone":11,"shruti_cents":1100,"komal":false,"tivra":false},
+    {"swara":"Dha","western":"A","octave":0,"semitone":9,"shruti_cents":900,"komal":false,"tivra":false},
+    {"swara":"Pa","western":"G","octave":0,"semitone":7,"shruti_cents":700,"komal":false,"tivra":false},
+    {"swara":"Ma","western":"F","octave":0,"semitone":5,"shruti_cents":500,"komal":false,"tivra":false},
+    {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false},
+    {"swara":"Re","western":"D","octave":0,"semitone":2,"shruti_cents":200,"komal":false,"tivra":false},
+    {"swara":"Sa","western":"C","octave":0,"semitone":0,"shruti_cents":0,"komal":false,"tivra":false}
+  ],
+  "pakad": [
+    {"swara":"Sa","western":"C","octave":0,"semitone":0,"shruti_cents":0,"komal":false,"tivra":false},
+    {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false},
+    {"swara":"Pa","western":"G","octave":0,"semitone":7,"shruti_cents":700,"komal":false,"tivra":false},
+    {"swara":"Sa","western":"C","octave":1,"semitone":12,"shruti_cents":1200,"komal":false,"tivra":false}
+  ],
+  "swaras_used": [
+    {"swara":"Sa","western":"C","octave":0,"semitone":0,"shruti_cents":0,"komal":false,"tivra":false},
+    {"swara":"Re","western":"D","octave":0,"semitone":2,"shruti_cents":200,"komal":false,"tivra":false},
+    {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false},
+    {"swara":"Ma","western":"F","octave":0,"semitone":5,"shruti_cents":500,"komal":false,"tivra":false},
+    {"swara":"Pa","western":"G","octave":0,"semitone":7,"shruti_cents":700,"komal":false,"tivra":false},
+    {"swara":"Dha","western":"A","octave":0,"semitone":9,"shruti_cents":900,"komal":false,"tivra":false},
+    {"swara":"Ni","western":"B","octave":0,"semitone":11,"shruti_cents":1100,"komal":false,"tivra":false}
+  ],
+  "chalan": [],
+  "ornaments": [],
+  "rules": [],
+  "practices": [],
+  "lessons": [
+    {
+      "number": 1,
+      "title": "Twinkle Twinkle Little Star",
+      "instruction": "A simple melody using C major. Hold each note steady. The tune uses only Sa, Re, Ga, Ma and Pa.",
+      "notes": [
+        {"swara":"Sa","western":"C","octave":0,"semitone":0,"shruti_cents":0,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Sa","western":"C","octave":0,"semitone":0,"shruti_cents":0,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Pa","western":"G","octave":0,"semitone":7,"shruti_cents":700,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Pa","western":"G","octave":0,"semitone":7,"shruti_cents":700,"komal":false,"tivra":false,"beats":2},
+        {"rest": true},
+        {"swara":"Dha","western":"A","octave":0,"semitone":9,"shruti_cents":900,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Dha","western":"A","octave":0,"semitone":9,"shruti_cents":900,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Pa","western":"G","octave":0,"semitone":7,"shruti_cents":700,"komal":false,"tivra":false,"beats":4},
+        {"rest": true},
+        {"swara":"Ma","western":"F","octave":0,"semitone":5,"shruti_cents":500,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ma","western":"F","octave":0,"semitone":5,"shruti_cents":500,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false,"beats":2},
+        {"rest": true},
+        {"swara":"Re","western":"D","octave":0,"semitone":2,"shruti_cents":200,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Re","western":"D","octave":0,"semitone":2,"shruti_cents":200,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Sa","western":"C","octave":0,"semitone":0,"shruti_cents":0,"komal":false,"tivra":false,"beats":4}
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Ode to Joy",
+      "instruction": "Beethoven's theme from the Ninth Symphony. A stepwise melody in C major — mostly Re, Ga, Ma, Pa with Sa as the home note.",
+      "notes": [
+        {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ma","western":"F","octave":0,"semitone":5,"shruti_cents":500,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Pa","western":"G","octave":0,"semitone":7,"shruti_cents":700,"komal":false,"tivra":false,"beats":2},
+        {"rest": true},
+        {"swara":"Pa","western":"G","octave":0,"semitone":7,"shruti_cents":700,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ma","western":"F","octave":0,"semitone":5,"shruti_cents":500,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Re","western":"D","octave":0,"semitone":2,"shruti_cents":200,"komal":false,"tivra":false,"beats":2},
+        {"rest": true},
+        {"swara":"Sa","western":"C","octave":0,"semitone":0,"shruti_cents":0,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Sa","western":"C","octave":0,"semitone":0,"shruti_cents":0,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Re","western":"D","octave":0,"semitone":2,"shruti_cents":200,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false,"beats":2},
+        {"rest": true},
+        {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false,"beats":3},
+        {"swara":"Re","western":"D","octave":0,"semitone":2,"shruti_cents":200,"komal":false,"tivra":false,"beats":1},
+        {"swara":"Re","western":"D","octave":0,"semitone":2,"shruti_cents":200,"komal":false,"tivra":false,"beats":4}
+      ]
+    },
+    {
+      "number": 3,
+      "title": "C Major ascending and descending",
+      "instruction": "The full scale up and down. Set your temperament to Equal for standard Western tuning. Hold each note clean and steady.",
+      "notes": [
+        {"swara":"Sa","western":"C","octave":0,"semitone":0,"shruti_cents":0,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Re","western":"D","octave":0,"semitone":2,"shruti_cents":200,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ma","western":"F","octave":0,"semitone":5,"shruti_cents":500,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Pa","western":"G","octave":0,"semitone":7,"shruti_cents":700,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Dha","western":"A","octave":0,"semitone":9,"shruti_cents":900,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ni","western":"B","octave":0,"semitone":11,"shruti_cents":1100,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Sa","western":"C","octave":1,"semitone":12,"shruti_cents":1200,"komal":false,"tivra":false,"beats":4},
+        {"rest": true},
+        {"swara":"Sa","western":"C","octave":1,"semitone":12,"shruti_cents":1200,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ni","western":"B","octave":0,"semitone":11,"shruti_cents":1100,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Dha","western":"A","octave":0,"semitone":9,"shruti_cents":900,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Pa","western":"G","octave":0,"semitone":7,"shruti_cents":700,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ma","western":"F","octave":0,"semitone":5,"shruti_cents":500,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Ga","western":"E","octave":0,"semitone":4,"shruti_cents":400,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Re","western":"D","octave":0,"semitone":2,"shruti_cents":200,"komal":false,"tivra":false,"beats":2},
+        {"swara":"Sa","western":"C","octave":0,"semitone":0,"shruti_cents":0,"komal":false,"tivra":false,"beats":4}
+      ]
+    }
+  ]
+}

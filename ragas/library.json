@@ -1,0 +1,7550 @@
+[
+  {
+    "id": "twinkle",
+    "title": "Twinkle Twinkle Little Star",
+    "origin": "Traditional / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "children",
+      "western",
+      "vocal"
+    ],
+    "tempo_bpm": 100,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Twin-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-kle"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "twin-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-kle"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "lit-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-tle"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "star"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "how"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "I"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "won-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-der"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "what"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "you"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "are"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Up"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-bove"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "the"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "world"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "so"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "high"
+      }
+    ]
+  },
+  {
+    "id": "mary_lamb",
+    "title": "Mary Had a Little Lamb",
+    "origin": "Traditional / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "children",
+      "western",
+      "vocal"
+    ],
+    "tempo_bpm": 100,
+    "notes": [
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ry"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "had"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "lit-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-tle"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "lamb"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "lit-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-tle"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "lamb"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "lit-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-tle"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "lamb"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ry"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "had"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "lit-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-tle"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "lamb"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "its"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "fleece"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "was"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "white"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "as"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "snow"
+      }
+    ]
+  },
+  {
+    "id": "baa_baa",
+    "title": "Baa Baa Black Sheep",
+    "origin": "Traditional / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "children",
+      "western",
+      "vocal"
+    ],
+    "tempo_bpm": 100,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Baa"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Baa"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "black"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "sheep"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "have"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "you"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "a-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-ny"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "wool"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "yes"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "sir"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "yes"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "sir"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "three"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "bags"
+      }
+    ]
+  },
+  {
+    "id": "hot_cross_buns",
+    "title": "Hot Cross Buns",
+    "origin": "Traditional / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "children",
+      "western",
+      "vocal"
+    ],
+    "tempo_bpm": 90,
+    "notes": [
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Hot"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "cross"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "buns"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "hot"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "cross"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "buns"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "one"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "a"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "pen-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "-ny"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "two"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "a"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "pen-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "-ny"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "hot"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "cross"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "buns"
+      }
+    ]
+  },
+  {
+    "id": "jack_jill",
+    "title": "Jack and Jill",
+    "origin": "Traditional / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "children",
+      "western",
+      "vocal"
+    ],
+    "tempo_bpm": 110,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Jack"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "and"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Jill"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "went"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "up"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "the"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "hill"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "fetch"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "pail"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "of"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "wa-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-ter"
+      }
+    ]
+  },
+  {
+    "id": "old_mcdonald",
+    "title": "Old MacDonald",
+    "origin": "Traditional / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "children",
+      "western",
+      "vocal"
+    ],
+    "tempo_bpm": 110,
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Old"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Mac-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-Don-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ald"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "had"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "farm"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "I"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "I"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "O"
+      }
+    ]
+  },
+  {
+    "id": "ode_to_joy",
+    "title": "Ode to Joy",
+    "origin": "Beethoven / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "western",
+      "classical",
+      "instrumental"
+    ],
+    "tempo_bpm": 100,
+    "notes": [
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "F"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "G"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "G"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "F"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "D"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "C"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "C"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "D"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.75,
+        "label": "E"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "D"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "D"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "F"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "G"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "G"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "F"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "D"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "C"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "C"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "D"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.75,
+        "label": "D"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "C"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "C"
+      }
+    ]
+  },
+  {
+    "id": "fur_elise",
+    "title": "Für Elise (Opening)",
+    "origin": "Beethoven / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "western",
+      "classical",
+      "instrumental",
+      "piano"
+    ],
+    "tempo_bpm": 120,
+    "notes": [
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "E"
+      },
+      {
+        "note": "D#",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "D#"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "E"
+      },
+      {
+        "note": "D#",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "D#"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "E"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "B"
+      },
+      {
+        "note": "D",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "D"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "C"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "A"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "C"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "E"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "A"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "B"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "E"
+      },
+      {
+        "note": "G#",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "G#"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "B"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "C"
+      }
+    ]
+  },
+  {
+    "id": "moonlight_sonata",
+    "title": "Moonlight Sonata (Opening Theme)",
+    "origin": "Beethoven / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "western",
+      "classical",
+      "instrumental",
+      "piano"
+    ],
+    "tempo_bpm": 60,
+    "notes": [
+      {
+        "note": "G#",
+        "octave": 4,
+        "duration": 0.33,
+        "label": "G#"
+      },
+      {
+        "note": "C#",
+        "octave": 5,
+        "duration": 0.33,
+        "label": "C#"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.33,
+        "label": "E"
+      },
+      {
+        "note": "G#",
+        "octave": 4,
+        "duration": 0.33,
+        "label": "G#"
+      },
+      {
+        "note": "C#",
+        "octave": 5,
+        "duration": 0.33,
+        "label": "C#"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.33,
+        "label": "E"
+      },
+      {
+        "note": "G#",
+        "octave": 4,
+        "duration": 0.33,
+        "label": "G#"
+      },
+      {
+        "note": "C#",
+        "octave": 5,
+        "duration": 0.33,
+        "label": "C#"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.33,
+        "label": "E"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 0.33,
+        "label": "F#"
+      },
+      {
+        "note": "C#",
+        "octave": 5,
+        "duration": 0.33,
+        "label": "C#"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.33,
+        "label": "E"
+      }
+    ]
+  },
+  {
+    "id": "canon_in_d",
+    "title": "Canon in D (Melody)",
+    "origin": "Pachelbel / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "western",
+      "classical",
+      "instrumental"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "F#",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "F#"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "D",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "D"
+      },
+      {
+        "note": "C#",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "C#"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "B"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "A"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "B"
+      },
+      {
+        "note": "C#",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "C#"
+      },
+      {
+        "note": "D",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "D"
+      },
+      {
+        "note": "C#",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "C#"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "B"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "A"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "G"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "F#"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "G"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "A"
+      }
+    ]
+  },
+  {
+    "id": "minuet_in_g",
+    "title": "Minuet in G",
+    "origin": "Bach / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "western",
+      "classical",
+      "instrumental"
+    ],
+    "tempo_bpm": 120,
+    "notes": [
+      {
+        "note": "D",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "D"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "G"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "A"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "B"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "C"
+      },
+      {
+        "note": "D",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "D"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "G"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "G"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "C"
+      },
+      {
+        "note": "D",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "D"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "E"
+      },
+      {
+        "note": "F#",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "F#"
+      },
+      {
+        "note": "G",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "G"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "G"
+      }
+    ]
+  },
+  {
+    "id": "air_on_g_string",
+    "title": "Air on the G String",
+    "origin": "Bach / Public Domain",
+    "difficulty": "advanced",
+    "tags": [
+      "western",
+      "classical",
+      "instrumental"
+    ],
+    "tempo_bpm": 60,
+    "notes": [
+      {
+        "note": "D",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "D"
+      },
+      {
+        "note": "C#",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "C#"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "B"
+      },
+      {
+        "note": "C#",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "C#"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "A"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "G"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "F#"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "E"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "F#"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "D"
+      }
+    ]
+  },
+  {
+    "id": "happy_birthday",
+    "title": "Happy Birthday",
+    "origin": "Traditional / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "western",
+      "vocal",
+      "folk"
+    ],
+    "tempo_bpm": 90,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.375,
+        "label": "Hap-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.125,
+        "label": "-py"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "birth-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-day"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "you"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.375,
+        "label": "Hap-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.125,
+        "label": "-py"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "birth-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-day"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "you"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.375,
+        "label": "Hap-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.125,
+        "label": "-py"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "birth-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-day"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "dear"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "—"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "—"
+      },
+      {
+        "note": "A#",
+        "octave": 4,
+        "duration": 0.375,
+        "label": "Hap-"
+      },
+      {
+        "note": "A#",
+        "octave": 4,
+        "duration": 0.125,
+        "label": "-py"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "birth-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-day"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "you"
+      }
+    ]
+  },
+  {
+    "id": "scarborough_fair",
+    "title": "Scarborough Fair",
+    "origin": "Traditional English / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "western",
+      "folk",
+      "vocal"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Are"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "you"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "go-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-ing"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Scar-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-bor-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ough"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Fair"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Pars-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ley"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "sage"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "rose-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mar-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-y"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "and thyme"
+      }
+    ]
+  },
+  {
+    "id": "greensleeves",
+    "title": "Greensleeves",
+    "origin": "Traditional English / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "western",
+      "folk",
+      "vocal"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.75,
+        "label": "A-"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "-las"
+      },
+      {
+        "note": "D",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "my"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.75,
+        "label": "love"
+      },
+      {
+        "note": "D",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "—"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "you"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "do"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.75,
+        "label": "me"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "wrong"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.75,
+        "label": "cast"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "me"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "off"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.75,
+        "label": "dis-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.75,
+        "label": "-cour-"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-teous-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ly"
+      }
+    ]
+  },
+  {
+    "id": "danny_boy",
+    "title": "Danny Boy",
+    "origin": "Traditional Irish / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "western",
+      "folk",
+      "vocal",
+      "irish"
+    ],
+    "tempo_bpm": 72,
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Oh"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "Dan-"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "-ny"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "boy"
+      },
+      {
+        "note": "D",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "the"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "pipes"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "the"
+      },
+      {
+        "note": "E",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "pipes"
+      },
+      {
+        "note": "D",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "are"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "cal-"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "-ling"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "molly_malone",
+    "title": "Molly Malone",
+    "origin": "Traditional Irish / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "western",
+      "folk",
+      "vocal",
+      "irish"
+    ],
+    "tempo_bpm": 90,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "In"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dub-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-lin's"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "fair"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "ci-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ty"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "where"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "girls"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "are"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "so"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "pret-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ty"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "'twas"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "there"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "I"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "first"
+      }
+    ]
+  },
+  {
+    "id": "alouette",
+    "title": "Alouette",
+    "origin": "French Canadian Folk / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "folk",
+      "western",
+      "vocal",
+      "french"
+    ],
+    "tempo_bpm": 110,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "A-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-lou-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-et-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-te"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "gen-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-tille"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "A-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-lou-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-et-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-te"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "je"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "te"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "plu-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-me-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-rai"
+      }
+    ]
+  },
+  {
+    "id": "frere_jacques",
+    "title": "Frère Jacques",
+    "origin": "Traditional French / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "western",
+      "folk",
+      "vocal",
+      "french",
+      "children"
+    ],
+    "tempo_bpm": 100,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Frè-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-re"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Jac-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ques"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Frè-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-re"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Jac-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ques"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "dor-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mez"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-vous"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "dor-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mez"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-vous"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.375,
+        "label": "son-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.375,
+        "label": "-nez"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.375,
+        "label": "les"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.375,
+        "label": "ma-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.375,
+        "label": "-ti-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.375,
+        "label": "-nes"
+      }
+    ]
+  },
+  {
+    "id": "yankee_doodle",
+    "title": "Yankee Doodle",
+    "origin": "Traditional American / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "western",
+      "folk",
+      "vocal",
+      "american"
+    ],
+    "tempo_bpm": 120,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Yan-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-kee"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Doo-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-dle"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "went"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "town"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "rid-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ing"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "on"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "po-"
+      },
+      {
+        "note": "G",
+        "octave": 3,
+        "duration": 0.5,
+        "label": "-ny"
+      },
+      {
+        "note": "A",
+        "octave": 3,
+        "duration": 0.5,
+        "label": "stuck"
+      },
+      {
+        "note": "B",
+        "octave": 3,
+        "duration": 0.5,
+        "label": "a"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "feath-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-er"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "in"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "his"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "cap"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "and"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "called"
+      }
+    ]
+  },
+  {
+    "id": "sa_re_ga",
+    "title": "Sa Re Ga Ma (Shuddha Sargam)",
+    "origin": "Traditional Indian / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "indian",
+      "classical",
+      "vocal",
+      "sargam"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Sa"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Re"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "Sa'"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "Sa'"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Re"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Sa"
+      }
+    ]
+  },
+  {
+    "id": "raga_yaman",
+    "title": "Raga Yaman — Aaroha Avaroha",
+    "origin": "Indian Classical / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "indian",
+      "classical",
+      "raga",
+      "instrumental"
+    ],
+    "tempo_bpm": 70,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Sa"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma↑"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "Sa'"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "Sa'"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma↑"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Re"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Sa"
+      }
+    ]
+  },
+  {
+    "id": "raga_bhairav",
+    "title": "Raga Bhairav — Aaroha",
+    "origin": "Indian Classical / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "indian",
+      "classical",
+      "raga",
+      "morning"
+    ],
+    "tempo_bpm": 65,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Sa"
+      },
+      {
+        "note": "C#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Re↓"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "G#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha↓"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "Sa'"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "Sa'"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni"
+      },
+      {
+        "note": "G#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha↓"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga"
+      },
+      {
+        "note": "C#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Re↓"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Sa"
+      }
+    ]
+  },
+  {
+    "id": "raga_bhoopali",
+    "title": "Raga Bhoopali",
+    "origin": "Indian Classical / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "indian",
+      "classical",
+      "raga",
+      "pentatonic"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Sa"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Re"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "Sa'"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "Sa'"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Re"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Sa"
+      }
+    ]
+  },
+  {
+    "id": "raga_kafi",
+    "title": "Raga Kafi — Simple Phrase",
+    "origin": "Indian Classical / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "indian",
+      "classical",
+      "raga"
+    ],
+    "tempo_bpm": 75,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Sa"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Re"
+      },
+      {
+        "note": "D#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga↓"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "A#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni↓"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "Sa'"
+      },
+      {
+        "note": "A#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni↓"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma"
+      },
+      {
+        "note": "D#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga↓"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Sa"
+      }
+    ]
+  },
+  {
+    "id": "raga_bageshri",
+    "title": "Raga Bageshri — Evening Raga",
+    "origin": "Indian Classical / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "indian",
+      "classical",
+      "raga",
+      "evening"
+    ],
+    "tempo_bpm": 70,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Sa"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Re"
+      },
+      {
+        "note": "D#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "A#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "Sa'"
+      },
+      {
+        "note": "A#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma"
+      },
+      {
+        "note": "D#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Re"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Sa"
+      }
+    ]
+  },
+  {
+    "id": "raga_desh",
+    "title": "Raga Desh — Popular Phrase",
+    "origin": "Indian Classical / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "indian",
+      "classical",
+      "raga"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Sa"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "Sa'"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Dha"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ma"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ga"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Sa"
+      }
+    ]
+  },
+  {
+    "id": "amar_sonar_bangla",
+    "title": "Amar Sonar Bangla (Opening)",
+    "origin": "Rabindranath Tagore / Public Domain (pre-1928)",
+    "difficulty": "intermediate",
+    "tags": [
+      "bengali",
+      "folk",
+      "vocal",
+      "tagore"
+    ],
+    "tempo_bpm": 75,
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "A-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mar"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "so-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-nar"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Ban-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-gla"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mi"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-mai"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "bha-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-lo-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ba-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "-si"
+      }
+    ]
+  },
+  {
+    "id": "ekla_cholo_re",
+    "title": "Ekla Cholo Re",
+    "origin": "Rabindranath Tagore / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "bengali",
+      "folk",
+      "vocal",
+      "tagore"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ja-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-di"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "tor"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "dak"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "shu-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ne"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ke"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "na"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "a-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-se"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "ta-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ha"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "le"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "purano_sei_diner",
+    "title": "Purano Sei Diner Kotha",
+    "origin": "Rabindranath Tagore / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "bengali",
+      "folk",
+      "vocal",
+      "tagore"
+    ],
+    "tempo_bpm": 72,
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pu-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ra-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-no"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "sei"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "di-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ner"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ko-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-tha"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bu-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-li"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ki"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "go"
+      }
+    ]
+  },
+  {
+    "id": "boro_asha_kore",
+    "title": "Boro Asha Kore",
+    "origin": "Traditional Bengali / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "bengali",
+      "folk",
+      "vocal"
+    ],
+    "tempo_bpm": 85,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Bo-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ro"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-sha"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "ko-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-re"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "e-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-le"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "mo-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-re"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "kan-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-the"
+      }
+    ]
+  },
+  {
+    "id": "dhitang_dhitang",
+    "title": "Dhitang Dhitang Bole",
+    "origin": "Rabindranath Tagore / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "bengali",
+      "folk",
+      "vocal",
+      "tagore",
+      "children"
+    ],
+    "tempo_bpm": 120,
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "Dhi-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "-tang"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "dhi-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "-tang"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bo-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-le"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "na-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-chhe"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bhu-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-bor"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "je-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-le"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "bande_mataram",
+    "title": "Bande Mataram (Opening Phrase)",
+    "origin": "Bankim Chandra / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "bengali",
+      "folk",
+      "vocal",
+      "patriotic"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ban-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-de"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "ma-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ta-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-ram"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "su-"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ja-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-lam"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "su-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-phal-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-am"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "raghupati_raghav",
+    "title": "Raghupati Raghav Raja Ram",
+    "origin": "Traditional Bhajan / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "hindi",
+      "folk",
+      "vocal",
+      "bhajan"
+    ],
+    "tempo_bpm": 100,
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ra-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ghu-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-pa-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ti"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ra-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ghav"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Ra-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ja"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ram"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ti-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ta"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Sí-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ta"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ram"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "vande_mataram_hindi",
+    "title": "Jana Gana Mana (Opening)",
+    "origin": "Rabindranath Tagore / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "hindi",
+      "folk",
+      "vocal",
+      "patriotic"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ja-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-na"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ga-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-na"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "ma-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-na"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-dhi-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-na-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ya-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ka"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Bha-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ra-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ta"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "bha-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-gya"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "-vi-"
+      }
+    ]
+  },
+  {
+    "id": "oh_susanna",
+    "title": "Oh Susanna",
+    "origin": "Stephen Foster / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "western",
+      "folk",
+      "vocal",
+      "american"
+    ],
+    "tempo_bpm": 120,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "I"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "come"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "from"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Al-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-a-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ba-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ma"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "with"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "my"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ban-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-jo"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "on"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "my"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "knee"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "oh_when_saints",
+    "title": "When the Saints Go Marching In",
+    "origin": "Traditional Gospel / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "western",
+      "folk",
+      "vocal",
+      "gospel",
+      "american"
+    ],
+    "tempo_bpm": 120,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Oh"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "when"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "the"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "saints"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "oh"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "when"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "the"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "saints"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "oh"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "when"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "the"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "saints"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "go"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "mar-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ching"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "in"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "clementine",
+    "title": "Oh My Darling Clementine",
+    "origin": "Traditional American / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "western",
+      "folk",
+      "vocal",
+      "american"
+    ],
+    "tempo_bpm": 100,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.75,
+        "label": "In"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "a"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ca-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-vern"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "in"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "can-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-yon"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ex-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ca-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-va-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ting"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "for"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "mine"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.75,
+        "label": "lived"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.25,
+        "label": "a"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "mi-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ner"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "for-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ty"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ni-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ner"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "london_bridge",
+    "title": "London Bridge is Falling Down",
+    "origin": "Traditional / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "western",
+      "children",
+      "vocal",
+      "english"
+    ],
+    "tempo_bpm": 110,
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Lon-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-don"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bridge"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "is"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "fall-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ing"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "down"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "fall-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ing"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "down"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "fall-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ing"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "down"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Lon-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-don"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bridge"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "is"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "fall-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-ing"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "down"
+      }
+    ]
+  },
+  {
+    "id": "hava_nagila",
+    "title": "Hava Nagila",
+    "origin": "Traditional Jewish Folk / Public Domain",
+    "difficulty": "intermediate",
+    "tags": [
+      "folk",
+      "western",
+      "vocal",
+      "jewish"
+    ],
+    "tempo_bpm": 120,
+    "notes": [
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Ha-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-va"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "na-"
+      },
+      {
+        "note": "B",
+        "octave": 3,
+        "duration": 0.5,
+        "label": "-gi-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-la"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "ha-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-va"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "na-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-gi-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-la"
+      },
+      {
+        "note": "B",
+        "octave": 3,
+        "duration": 0.5,
+        "label": "ha-"
+      },
+      {
+        "note": "A",
+        "octave": 3,
+        "duration": 1.5,
+        "label": "-va"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "na-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-gi-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-la"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ve-"
+      },
+      {
+        "note": "B",
+        "octave": 3,
+        "duration": 0.5,
+        "label": "-nis-"
+      },
+      {
+        "note": "A",
+        "octave": 3,
+        "duration": 1.0,
+        "label": "-me-"
+      },
+      {
+        "note": "A",
+        "octave": 3,
+        "duration": 2.0,
+        "label": "-cha"
+      }
+    ]
+  },
+  {
+    "id": "pentatonic_major",
+    "title": "Major Pentatonic Scale",
+    "origin": "Universal / No Copyright",
+    "difficulty": "beginner",
+    "tags": [
+      "exercise",
+      "western",
+      "indian",
+      "universal"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "1"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "2"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "3"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "5"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "6"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 1.0,
+        "label": "8"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "6"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "5"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "3"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "2"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "1"
+      }
+    ]
+  },
+  {
+    "id": "pentatonic_minor",
+    "title": "Minor Pentatonic Scale",
+    "origin": "Universal / No Copyright",
+    "difficulty": "beginner",
+    "tags": [
+      "exercise",
+      "western",
+      "blues",
+      "universal"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "A",
+        "octave": 3,
+        "duration": 0.5,
+        "label": "1"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "b3"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "4"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "5"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "b7"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "8"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "b7"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "5"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "4"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "b3"
+      },
+      {
+        "note": "A",
+        "octave": 3,
+        "duration": 1.0,
+        "label": "1"
+      }
+    ]
+  },
+  {
+    "id": "chromatic_scale",
+    "title": "Chromatic Scale",
+    "origin": "Universal / No Copyright",
+    "difficulty": "advanced",
+    "tags": [
+      "exercise",
+      "western",
+      "universal"
+    ],
+    "tempo_bpm": 80,
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "C"
+      },
+      {
+        "note": "C#",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "C#"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "D"
+      },
+      {
+        "note": "D#",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "D#"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "E"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "F"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "F#"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "G"
+      },
+      {
+        "note": "G#",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "G#"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "A"
+      },
+      {
+        "note": "A#",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "A#"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.25,
+        "label": "B"
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "C'"
+      }
+    ]
+  },
+  {
+    "id": "meera_prabhu",
+    "title": "Prabhu Ji Dijo Darshan Mohe (Meera Bhajan)",
+    "origin": "Meerabai / Public Domain (16th century)",
+    "difficulty": "intermediate",
+    "tags": [
+      "hindi",
+      "bhajan",
+      "vocal",
+      "classical",
+      "meera"
+    ],
+    "tempo_bpm": 72,
+    "lines": [
+      "Prabhu ji dijo darshan mohe",
+      "Bin darshan vyaakul ho jaaun",
+      "Kaayaa kaashi mein bin dekhe",
+      "Tore bin chain na aaun"
+    ],
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pra-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-bhu"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ji"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "di-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-jo"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "dar-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-shan"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "mo-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-he"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Bin"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "dar-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-shan"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "vyaa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-kul"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ho"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "jaa-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-un"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Kaa-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-yaa"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "kaa-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-shi"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "mein"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bin"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "dek-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-he"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "To-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-re"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bin"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "chain"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "na"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "aa-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-un"
+      }
+    ]
+  },
+  {
+    "id": "meera_mharo",
+    "title": "Mharo Piya Gayo Brajmahe (Meera Bhajan)",
+    "origin": "Meerabai / Public Domain (16th century)",
+    "difficulty": "beginner",
+    "tags": [
+      "hindi",
+      "bhajan",
+      "vocal",
+      "classical",
+      "meera",
+      "rajasthani"
+    ],
+    "tempo_bpm": 80,
+    "lines": [
+      "Mharo piya gayo Brajmahe",
+      "Ke bin neend na aave",
+      "Aavo ri saheliyan mil baithke",
+      "Piya ki yaad sunaave"
+    ],
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Mha-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ro"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "pi-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ya"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ga-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-yo"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Braj-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-ma-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-he"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ke"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bin"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "neend"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "na"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "aa-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-ve"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Aa-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-vo"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ri"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "sa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-he-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-li-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-yan"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "mil"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "baith-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-ke"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pi-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ya"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ki"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "yaad"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "su-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-naa-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-ve"
+      }
+    ]
+  },
+  {
+    "id": "kheyal_yaman_bandish",
+    "title": "Eri Aali Piya Bin — Kheyal in Yaman (Sthayi)",
+    "origin": "Traditional Kheyal Bandish / Public Domain",
+    "difficulty": "advanced",
+    "tags": [
+      "hindi",
+      "classical",
+      "kheyal",
+      "vocal",
+      "raga",
+      "yaman"
+    ],
+    "tempo_bpm": 60,
+    "lines": [
+      "Eri aali piya bin",
+      "Naahi aavat chain",
+      "Aali piya bin naahi",
+      "Naahi chain"
+    ],
+    "notes": [
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "E-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ri"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "aa-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-li"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "pi-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ya"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bin"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "—"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Naa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-hi"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "aa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-vat"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "chain"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "—"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "Aa-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-li"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "pi-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ya"
+      },
+      {
+        "note": "F#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bin"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "naa-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-hi"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Naa-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-hi"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "chain"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "—"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "—"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "bhairavi_babul",
+    "title": "Babul Mora Naihar Chooto Jaye (Thumri — Bhairavi)",
+    "origin": "Wajid Ali Shah / Public Domain (1847)",
+    "difficulty": "advanced",
+    "tags": [
+      "hindi",
+      "thumri",
+      "bhairavi",
+      "vocal",
+      "classical"
+    ],
+    "tempo_bpm": 58,
+    "lines": [
+      "Babul mora naihar chooto jaye",
+      "Char kahaar mil doli uthaayen",
+      "Mora apna begaana hoye"
+    ],
+    "notes": [
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "Ba-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-bul"
+      },
+      {
+        "note": "G#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "mo-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ra"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "nai-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-har"
+      },
+      {
+        "note": "C#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "choo-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-to"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "jaa-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-ye"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Char"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ka-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-haar"
+      },
+      {
+        "note": "G#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "mil"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "do-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-li"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "u-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-thaa-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-yen"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "—"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "Mo-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ra"
+      },
+      {
+        "note": "G#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ap-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-na"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "be-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-gaa-"
+      },
+      {
+        "note": "C#",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-na"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ho-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ye"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "raghupati_extended",
+    "title": "Raghupati Raghav Raja Ram — Full Bhajan",
+    "origin": "Traditional Bhajan / Public Domain",
+    "difficulty": "beginner",
+    "tags": [
+      "hindi",
+      "bhajan",
+      "vocal",
+      "gandhi"
+    ],
+    "tempo_bpm": 100,
+    "lines": [
+      "Raghupati Raghav Raja Ram",
+      "Patit Paavan Sita Ram",
+      "Sita Ram Sita Ram",
+      "Bhaj pyaare tu Sita Ram"
+    ],
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ra-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ghu-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-pa-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ti"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ra-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ghav"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ra-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ja"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Ram"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Pa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-tit"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Paa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-van"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Si-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ta"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Ram"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Si-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ta"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ram"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Si-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ta"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Ram"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Bhaj"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "pyaa-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-re"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "tu"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Si-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ta"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "Ram"
+      }
+    ]
+  },
+  {
+    "id": "amar_shonar_bangla_full",
+    "title": "Amar Shonar Bangla — Full Stanza (Tagore)",
+    "origin": "Rabindranath Tagore / Public Domain (1906)",
+    "difficulty": "intermediate",
+    "tags": [
+      "bengali",
+      "rabindra_sangeet",
+      "vocal",
+      "tagore",
+      "patriotic"
+    ],
+    "tempo_bpm": 72,
+    "lines": [
+      "Amar shonar Bangla, ami tomay bhalobasi",
+      "Chirodin tomar akash, tomar batas, amar prane bajay bashi",
+      "O ma, phaguney tomar amer boney ghrane pagal kore",
+      "Mori hay, hay re"
+    ],
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "A-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mar"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "sho-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-nar"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "Ban-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-gla"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mi"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-may"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bha-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-lo-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "-ba-si"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Chi-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ro-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-din"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mar"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "aa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-kash"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mar"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "baa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-tas"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "aa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mar"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "praa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ne"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "baa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-jay"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "baa-shi"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "O"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ma"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "phaa-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-gu-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ney"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mar"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "aa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mer"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bo-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ney"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ghaa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ne"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "paa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-gal"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "ko-re"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Mo-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ri"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "hay"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "hay"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "re"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "ekla_cholo_full",
+    "title": "Jodi Tor Dak Sune Keu Na Ase (Ekla Cholo Re)",
+    "origin": "Rabindranath Tagore / Public Domain (1905)",
+    "difficulty": "intermediate",
+    "tags": [
+      "bengali",
+      "rabindra_sangeet",
+      "vocal",
+      "tagore"
+    ],
+    "tempo_bpm": 78,
+    "lines": [
+      "Jodi tor dak shune keu na ashe",
+      "Tobe ekla cholo re",
+      "Jodi keu katha na koy",
+      "Ore ore o abhaaga"
+    ],
+    "notes": [
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Jo-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-di"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "tor"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "dak"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "shu-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ne"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "keu"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "na"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "aa-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.0,
+        "label": "-she"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "To-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-be"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ek-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-la"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "cho-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "-lo re"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Jo-"
+      },
+      {
+        "note": "F",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-di"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "keu"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ko-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-tha"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "na"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "koy"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "O-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-re"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "o-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-re"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "o"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ab-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-haa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ga"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "anandadhara",
+    "title": "Anandadhara Bohiche Bhubane",
+    "origin": "Rabindranath Tagore / Public Domain (1908)",
+    "difficulty": "intermediate",
+    "tags": [
+      "bengali",
+      "rabindra_sangeet",
+      "vocal",
+      "tagore",
+      "devotional"
+    ],
+    "tempo_bpm": 66,
+    "lines": [
+      "Anandadhara bohiche bhubane",
+      "Dina rajanir parashore",
+      "Jal thalay taray taray",
+      "Akash bhara surjo tara"
+    ],
+    "notes": [
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "A-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-nan-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-da-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-dha-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ra"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bo-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-hi-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-che"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bhu-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-ba-ne"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "Di-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-na"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ra-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ja-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-nir"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "pa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ra-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-sho-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-re"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Jal"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "thaa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-lay"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "taa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ray"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "taa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-ray"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "A-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-kash"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bha-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ra"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "sur-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-jo"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "taa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ra"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "tumi_robe",
+    "title": "Tumi Robe Nirobe",
+    "origin": "Rabindranath Tagore / Public Domain (1910)",
+    "difficulty": "intermediate",
+    "tags": [
+      "bengali",
+      "rabindra_sangeet",
+      "vocal",
+      "tagore",
+      "devotional"
+    ],
+    "tempo_bpm": 60,
+    "lines": [
+      "Tumi robe nirobe hridaye mama",
+      "Nibona alo andharey",
+      "Tomar hasi mukhe",
+      "Bedona aamar"
+    ],
+    "notes": [
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Tu-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mi"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ro-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-be"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ni-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ro-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-be"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "hri-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-da-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ye"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ma-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "-ma"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ni-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-bo-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-na"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "aa-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-lo"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "an-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-dhaa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-rey"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "To-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mar"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ha-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-si"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "mu-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-khe"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Be-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-do-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-na"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "aa-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mar"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "—"
+      }
+    ]
+  },
+  {
+    "id": "je_raat_e",
+    "title": "Je Raate Mor Duarguli Bhanglo Jhore",
+    "origin": "Rabindranath Tagore / Public Domain (1914)",
+    "difficulty": "advanced",
+    "tags": [
+      "bengali",
+      "rabindra_sangeet",
+      "vocal",
+      "tagore"
+    ],
+    "tempo_bpm": 56,
+    "lines": [
+      "Je raate mor duarguli bhanglo jhore",
+      "Kemane dharinu nidra ghere",
+      "Bahar hawa dilo uthore",
+      "Ami ghumiye rohilam"
+    ],
+    "notes": [
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Je"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "raa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-te"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "mor"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "duar-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-gu-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-li"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bhan-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-glo"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "jho-re"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Ke-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-maa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ne"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "dha-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ri-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-nu"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ni-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-draa"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ghe-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-re"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Baa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-har"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "haa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-wa"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "di-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-lo"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "u-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-tho-re"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "Aa-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mi"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ghu-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mi-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ye"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ro-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "-hi-lam"
+      }
+    ]
+  },
+  {
+    "id": "ami_chini_go_chini",
+    "title": "Ami Chini Go Chini Tomare",
+    "origin": "Rabindranath Tagore / Public Domain (1900)",
+    "difficulty": "beginner",
+    "tags": [
+      "bengali",
+      "rabindra_sangeet",
+      "vocal",
+      "tagore"
+    ],
+    "tempo_bpm": 88,
+    "lines": [
+      "Ami chini go chini tomare",
+      "O go bideshini",
+      "Tumi thako sindhu pare",
+      "O go bideshini"
+    ],
+    "notes": [
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "A-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mi"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "chi-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ni"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "go"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "chi-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ni"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-maa-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-re"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "O"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "go"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bi-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-de-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-shi-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "-ni"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Tu-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mi"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "thaa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ko"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "sin-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-dhu"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "paa-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-re"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "O"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "go"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "bi-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-de-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-shi-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 2.5,
+        "label": "-ni"
+      }
+    ]
+  },
+  {
+    "id": "aamar_matha_nato",
+    "title": "Aamar Matha Nato Kore Dao He",
+    "origin": "Rabindranath Tagore / Public Domain (Gitanjali, 1910)",
+    "difficulty": "intermediate",
+    "tags": [
+      "bengali",
+      "rabindra_sangeet",
+      "vocal",
+      "tagore",
+      "devotional"
+    ],
+    "tempo_bpm": 62,
+    "lines": [
+      "Aamar matha nato kore dao he tomar",
+      "Charan dhulaar tole",
+      "Shokal sandhya debara jaao he",
+      "Amar ahan jibe"
+    ],
+    "notes": [
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Aa-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mar"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ma-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-tha"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "naa-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-to"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "ko-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-re"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "dao"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "he"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to-"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-mar"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Cha-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-ran"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "dhu-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-laar"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "to-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "-le"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "C",
+        "octave": 5,
+        "duration": 0.5,
+        "label": "Sho-"
+      },
+      {
+        "note": "B",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-kal"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "san-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-dhya"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "de-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-bar"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "jaa-"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-o"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 1.5,
+        "label": "he"
+      },
+      {
+        "rest": true,
+        "duration": 0.5
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "Aa-"
+      },
+      {
+        "note": "A",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-mar"
+      },
+      {
+        "note": "G",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "a-"
+      },
+      {
+        "note": "E",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "-han"
+      },
+      {
+        "note": "D",
+        "octave": 4,
+        "duration": 0.5,
+        "label": "jii-"
+      },
+      {
+        "note": "C",
+        "octave": 4,
+        "duration": 2.0,
+        "label": "-be"
+      }
+    ]
+  }
+]
